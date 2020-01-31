@@ -1,0 +1,1 @@
+This tool was designed to replace the Excel version (which still exists) but reduce the number of clicks involved in generating an upload file for the Synology Download Manager
